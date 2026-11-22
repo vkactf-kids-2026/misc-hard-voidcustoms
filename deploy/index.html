@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Таможня пустот · Пункт «Грань»</title>
+  <link rel="stylesheet" href="/ui.css">
+  <link rel="stylesheet" href="/theme.css">
+  <script defer src="/ui.js"></script>
+  <script defer src="/panel.js"></script>
+</head>
+<body data-game="voidcustoms">
+  <header class="masthead"><div class="shell">
+    <span class="station">ПУНКТ «ГРАНЬ» / НОЧНАЯ СМЕНА</span><span class="mode">ПРОСВЕТ ГРУЗА</span>
+  </div></header>
+  <main class="shell">
+    <div class="hero">
+      <div><h1>Таможня пустот</h1>
+      <p>Посылка весит ровно столько, сколько в декларации. Нас интересует объём, которого в ней нет. Определите три крупнейшие запечатанные полости и восстановите снимок груза.</p></div>
+      <button id="new-case" class="primary" type="button">Принять посылку</button>
+    </div>
+    <p class="note">Паспорт выгрузки и координаты калибровочной оснастки находятся во вложениях задания.</p>
+    <div id="workspace" hidden>
+      <div class="ticket"><span class="label">Посылка</span><code id="case-number"></code></div>
+      <section class="panel">
+        <h2>Снимки сканера</h2>
+        <a id="data" class="button" download="parcel.vct">Скачать parcel.vct</a>
+      </section>
+      <section class="panel">
+        <h2>Декларация пустот</h2>
+        <form id="submission">
+          <label for="answer">SHA-256 карты и строки полостей по паспорту</label>
+          <textarea id="answer" rows="5" maxlength="110" spellcheck="false" required></textarea>
+          <button>Проверить</button>
+        </form>
+      </section>
+    </div>
+    <output id="result" aria-live="polite"></output>
+  </main>
+</body>
+</html>

@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light;
+  --bg: #efede5;
+  --panel: #fffdf6;
+  --line: #b5b2a5;
+  --ink: #241d1c;
+  --muted: #575253;
+  --accent: #942c3a;
+}
+body {
+  background: repeating-linear-gradient(90deg, #7b28300d 0 1px, transparent 1px 22px), var(--bg);
+}
+.masthead { background: #e3dfd3; }
+.hero h1 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 0.14em; }
+button.primary, .button.primary { color: #fffdf6; }
+.note { border-left: 3px solid var(--accent); padding: 0.25rem 0.9rem; color: var(--muted); }
+.panel .button { display: inline-block; }
+output[data-state="error"] { color: #942c3a; }
